@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1764174662 source:c:\users\2b tech\onedrive\documents\mes cours pdf\gestionemploye\main.cpp
+	<iostream>
+	<cstring>
+	"Employe.h"
+
+1764172909 c:\users\2b tech\onedrive\documents\mes cours pdf\gestionemploye\employe.h
+	<iostream>
+
+1764751791 source:c:\users\2b tech\onedrive\documents\mes cours pdf\gestionemploye\employe.cpp
+	<iostream>
+	<cstring>
+	"Employe.h"
+
